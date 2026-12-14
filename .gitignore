@@ -24,6 +24,9 @@ slm_viet_form_research/checkpoints/qwen25_0_5b_iter3_sft_dpo/tokenizer.json
 # Large processed training splits (reproducible in 10s via data_pipeline.py; keep test benchmarks & stats)
 slm_viet_form_research/data/processed/train/
 
+# Local manuscript / paper files (keep local only, do not push to GitHub)
+BAI_BAO_SLM_DIEN_FORM_TIENG_VIET.*
+
 # Unrelated local scratch / legacy notes
 training/
 tailieu.pdf

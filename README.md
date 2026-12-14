@@ -5,7 +5,7 @@
 [![Base Model](https://img.shields.io/badge/SLM-Qwen2.5--0.5B--Instruct-6f42c1.svg)](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)
 [![VRAM](https://img.shields.io/badge/Peak%20Inference%20VRAM-1.19%20GB-10b981.svg)](#)
 
-Mã nguồn thực nghiệm, bộ dữ liệu benchmark khóa cứng, **2 adapter LoRA đã huấn luyện sẵn (`Iter 4a Max-F1` & `Iter 4b Safe-DPO`)**, biểu đồ 300 DPI và toàn văn bài báo khoa học (`.md`, `.docx`, `.tex`) cho bài toán **Schema-Conditioned Vietnamese Text-to-Form Alignment from Noisy Text using Quantized Small Language Models**.
+Mã nguồn thực nghiệm, bộ dữ liệu benchmark khóa cứng, **2 adapter LoRA đã huấn luyện sẵn (`Iter 4a Max-F1` & `Iter 4b Safe-DPO`)**, và bộ biểu đồ 300 DPI cho bài toán **Schema-Conditioned Vietnamese Text-to-Form Alignment from Noisy Text using Quantized Small Language Models**.
 
 ---
 
@@ -31,9 +31,6 @@ Mã nguồn thực nghiệm, bộ dữ liệu benchmark khóa cứng, **2 adapte
 
 ```text
 SLMtoForm/
-├── BAI_BAO_SLM_DIEN_FORM_TIENG_VIET.md     # Bài báo hoàn chỉnh (Markdown)
-├── BAI_BAO_SLM_DIEN_FORM_TIENG_VIET.docx   # Bài báo hoàn chỉnh (Word, nhúng 5 hình 300 DPI)
-├── BAI_BAO_SLM_DIEN_FORM_TIENG_VIET.tex    # Bài báo hoàn chỉnh (LaTeX chuẩn IEEEtran 2 cột)
 ├── run_trained_slm_demo.py                 # Chạy thử nghiệm thực tế đầu-cuối + xuất đơn Word .docx
 ├── create_template.py                      # Tạo mẫu đơn hành chính Word (.docx)
 ├── templates/don_xin_nghi_phep.docx        # Mẫu biểu mẫu hành chính
