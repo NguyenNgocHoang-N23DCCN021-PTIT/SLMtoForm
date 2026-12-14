@@ -1,0 +1,46 @@
+{
+  "by_distortion": {
+    "qwen25_0_5b_iter1_sft_clean": {
+      "Nhẹ (<65%)": 30.77,
+      "Trung bình (65–85%)": 23.17,
+      "Nặng (>85%)": 7.65
+    },
+    "qwen25_0_5b_iter2_sft_multinoise": {
+      "Nhẹ (<65%)": 77.19,
+      "Trung bình (65–85%)": 81.41,
+      "Nặng (>85%)": 78.66
+    },
+    "qwen25_0_5b_iter3_sft_dpo": {
+      "Nhẹ (<65%)": 62.5,
+      "Trung bình (65–85%)": 70.59,
+      "Nặng (>85%)": 71.01
+    },
+    "qwen25_0_5b_iter4b_best_sft_dpo": {
+      "Nhẹ (<65%)": 75.47,
+      "Trung bình (65–85%)": 81.28,
+      "Nặng (>85%)": 81.39
+    }
+  },
+  "by_null_ratio": {
+    "qwen25_0_5b_iter1_sft_clean": {
+      "Ít ô trống (<65%)": 0.0,
+      "Vừa (65–75%)": 0.0,
+      "Nhiều ô trống (>75%)": 2.33
+    },
+    "qwen25_0_5b_iter2_sft_multinoise": {
+      "Ít ô trống (<65%)": 32.67,
+      "Vừa (65–75%)": 42.86,
+      "Nhiều ô trống (>75%)": 53.49
+    },
+    "qwen25_0_5b_iter3_sft_dpo": {
+      "Ít ô trống (<65%)": 10.89,
+      "Vừa (65–75%)": 39.29,
+      "Nhiều ô trống (>75%)": 55.81
+    },
+    "qwen25_0_5b_iter4b_best_sft_dpo": {
+      "Ít ô trống (<65%)": 20.79,
+      "Vừa (65–75%)": 50.0,
+      "Nhiều ô trống (>75%)": 60.47
+    }
+  }
+}

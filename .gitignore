@@ -1,0 +1,38 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Raw third-party cloned repos (pull via git clone in README)
+slm_viet_form_research/data/raw/
+
+# Large baseline weights (>100MB GitHub limit; reproducible via run_baselines.py)
+slm_viet_form_research/checkpoints/jointidsf_phobert_best.pt
+
+# Intermediate iteration weights (keep train_log.json for plotting; ship best Iter 4a & Iter 4b adapters)
+slm_viet_form_research/checkpoints/qwen25_0_5b_iter1_sft_clean/*.safetensors
+slm_viet_form_research/checkpoints/qwen25_0_5b_iter1_sft_clean/tokenizer.json
+slm_viet_form_research/checkpoints/qwen25_0_5b_iter2_sft_multinoise/*.safetensors
+slm_viet_form_research/checkpoints/qwen25_0_5b_iter2_sft_multinoise/tokenizer.json
+slm_viet_form_research/checkpoints/qwen25_0_5b_iter3_sft_dpo/*.safetensors
+slm_viet_form_research/checkpoints/qwen25_0_5b_iter3_sft_dpo/tokenizer.json
+
+# Large processed training splits (reproducible in 10s via data_pipeline.py; keep test benchmarks & stats)
+slm_viet_form_research/data/processed/train/
+
+# Unrelated local scratch / legacy notes
+training/
+tailieu.pdf
+baocao.pdf
+BAO_CAO_DATASET_VA_BASELINE*
+TOM_TAT_7_BAI_BAO_NGHIEN_CUU.docx
+HUONG_DAN_SLM_DIEN_FORM_ANDROID.md
+export_7_papers_summary.py
+export_report_docx.py
+demo_fill_form.py
+*.tmp
+~$*.docx

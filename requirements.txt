@@ -1,0 +1,26 @@
+# Core PyTorch (install CUDA 12.4 wheel if using NVIDIA GPU):
+# pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch>=2.5.0
+transformers>=4.49.0
+peft>=0.14.0
+bitsandbytes>=0.45.0
+accelerate>=1.2.0
+trl>=0.14.0
+datasets>=3.0.0
+safetensors>=0.4.5
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+tiktoken>=0.7.0
+
+# Baselines & Evaluation
+gliner>=0.2.15
+scikit-learn>=1.5.0
+seqeval>=1.2.2
+pytorch-crf>=0.7.2
+numpy>=1.26.0
+requests>=2.31.0
+
+# Visualization & Document Generation
+matplotlib>=3.9.0
+docxtpl>=0.18.0
+python-docx>=1.1.0

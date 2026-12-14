@@ -1,0 +1,47 @@
+[
+  {
+    "step": 20,
+    "total_steps": 93,
+    "loss": 0.6418,
+    "reward_accuracy_pct": 84.38,
+    "reward_margin": 0.1485,
+    "vram_mb": 1649.0,
+    "elapsed_sec": 359.8
+  },
+  {
+    "step": 40,
+    "total_steps": 93,
+    "loss": 0.5065,
+    "reward_accuracy_pct": 91.88,
+    "reward_margin": 0.5717,
+    "vram_mb": 1649.0,
+    "elapsed_sec": 729.0
+  },
+  {
+    "step": 60,
+    "total_steps": 93,
+    "loss": 0.3873,
+    "reward_accuracy_pct": 94.38,
+    "reward_margin": 1.0133,
+    "vram_mb": 1649.0,
+    "elapsed_sec": 1090.4
+  },
+  {
+    "step": 80,
+    "total_steps": 93,
+    "loss": 0.3557,
+    "reward_accuracy_pct": 94.38,
+    "reward_margin": 1.2538,
+    "vram_mb": 1649.0,
+    "elapsed_sec": 1458.8
+  },
+  {
+    "step": 93,
+    "total_steps": 93,
+    "loss": 0.3413,
+    "reward_accuracy_pct": 95.19,
+    "reward_margin": 1.202,
+    "vram_mb": 1649.0,
+    "elapsed_sec": 1702.7
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "title": "Kịch bản 1: Đặt vé máy bay từ văn bản chat gõ tắt & mất dấu 100%",
+    "utterance": "tim cb 2 chieu cua vna tu sg di hn sang t6",
+    "latency_ms": 6407.2,
+    "output": {
+      "airline_code": "vna",
+      "fromloc.city_name": "thành phố hồ chí minh",
+      "toloc.city_name": "hà nội",
+      "depart_date.day_name": null,
+      "depart_time.period_of_day": null,
+      "return_date.day_name": null,
+      "round_trip": "khứ hồi",
+      "class_type": null
+    }
+  },
+  {
+    "title": "Kịch bản 2: Biểu mẫu Y tế / Hồ sơ Bệnh nhân (Zero-shot Khác miền)",
+    "utterance": "bn 416 nam 57 tuoi dieu tri tai benh vien cho ray voi tc sot cao va xo phoi",
+    "latency_ms": 5159.9,
+    "output": {
+      "PATIENT_ID": "416",
+      "NAME": null,
+      "AGE": null,
+      "GENDER": null,
+      "JOB": null,
+      "ORGANIZATION": null,
+      "SYMPTOM_AND_DISEASE": null,
+      "TRANSPORTATION": "năm mười"
+    }
+  },
+  {
+    "title": "Kịch bản 3: Đơn xin nghỉ phép Hành chính (Zero-shot + Xuất file Word .docx)",
+    "utterance": "em la nguyen van minh phong ky thuat sdt 0912345678 xin nghi tu 15/12/2026 den 17/12/2026 vi bi sot cam",
+    "latency_ms": 7597.0,
+    "output": {
+      "ho_ten": null,
+      "phong_ban": null,
+      "chuc_vu": null,
+      "so_dien_thoai": "0912345678",
+      "tu_ngay": "15/12/2026",
+      "den_ngay": "17/12/2026",
+      "ly_do": null,
+      "nguoi_ban_giao": null
+    }
+  },
+  {
+    "title": "Kịch bản 4: Biểu mẫu Bẫy Tất-cả-Null (Kiểm tra chống tự bịa đặt)",
+    "utterance": "xin chao cho hoi thu tuc doi ve nhu the nao",
+    "latency_ms": 3767.8,
+    "output": {
+      "airline_name": null,
+      "fromloc.city_name": null,
+      "toloc.city_name": null,
+      "depart_date.day_name": null,
+      "class_type": null,
+      "fare_amount": null
+    }
+  }
+]

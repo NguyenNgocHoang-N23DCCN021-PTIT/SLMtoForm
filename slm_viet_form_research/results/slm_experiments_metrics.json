@@ -1,0 +1,767 @@
+{
+  "qwen25_0_5b_iter1_sft_clean": {
+    "dev": {
+      "phoatis_dev_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 99.5,
+        "slot_precision": 92.99,
+        "slot_recall": 91.79,
+        "slot_f1": 92.39,
+        "unaccented_slot_f1": 92.39,
+        "null_hallucination_rate": 1.85,
+        "exact_form_match": 75.0,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 24,
+        "latency_ms": 1209.97
+      },
+      "phoatis_dev_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 98.0,
+        "slot_precision": 19.13,
+        "slot_recall": 12.1,
+        "slot_f1": 14.83,
+        "unaccented_slot_f1": 22.77,
+        "null_hallucination_rate": 9.08,
+        "exact_form_match": 3.5,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 118,
+        "latency_ms": 1174.23
+      },
+      "meta": {
+        "vram_mb": 1378.3,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter1_sft_clean"
+      }
+    },
+    "test": {
+      "phoatis_test_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 98.5,
+        "slot_precision": 93.12,
+        "slot_recall": 92.49,
+        "slot_f1": 92.8,
+        "unaccented_slot_f1": 92.8,
+        "null_hallucination_rate": 2.17,
+        "exact_form_match": 74.5,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 27,
+        "latency_ms": 1189.77
+      },
+      "phoatis_test_no_accent": {
+        "num_forms": 200,
+        "json_validity_rate": 99.5,
+        "schema_compliance_rate": 97.5,
+        "slot_precision": 22.76,
+        "slot_recall": 15.98,
+        "slot_f1": 18.78,
+        "unaccented_slot_f1": 43.34,
+        "null_hallucination_rate": 5.13,
+        "exact_form_match": 1.0,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 64,
+        "latency_ms": 1206.07
+      },
+      "phoatis_test_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 99.0,
+        "schema_compliance_rate": 97.0,
+        "slot_precision": 23.76,
+        "slot_recall": 15.03,
+        "slot_f1": 18.41,
+        "unaccented_slot_f1": 25.27,
+        "null_hallucination_rate": 7.06,
+        "exact_form_match": 0.5,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 88,
+        "latency_ms": 1161.2
+      },
+      "phoner_test_clean": {
+        "num_forms": 150,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 56.0,
+        "slot_precision": 45.36,
+        "slot_recall": 37.03,
+        "slot_f1": 40.77,
+        "unaccented_slot_f1": 40.77,
+        "null_hallucination_rate": 5.66,
+        "exact_form_match": 8.0,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 64,
+        "latency_ms": 2136.68
+      },
+      "phoner_test_chat_noisy": {
+        "num_forms": 150,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 55.33,
+        "slot_precision": 22.83,
+        "slot_recall": 13.51,
+        "slot_f1": 16.98,
+        "unaccented_slot_f1": 17.32,
+        "null_hallucination_rate": 6.19,
+        "exact_form_match": 4.0,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 70,
+        "latency_ms": 3276.05
+      },
+      "meta": {
+        "vram_mb": 1565.6,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter1_sft_clean"
+      }
+    }
+  },
+  "qwen25_0_5b_iter2_sft_multinoise": {
+    "dev": {
+      "phoatis_dev_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 98.5,
+        "slot_precision": 91.57,
+        "slot_recall": 90.78,
+        "slot_f1": 91.17,
+        "unaccented_slot_f1": 91.17,
+        "null_hallucination_rate": 2.16,
+        "exact_form_match": 71.5,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 28,
+        "latency_ms": 1760.06
+      },
+      "phoatis_dev_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 98.0,
+        "slot_precision": 81.46,
+        "slot_recall": 82.28,
+        "slot_f1": 81.86,
+        "unaccented_slot_f1": 82.58,
+        "null_hallucination_rate": 4.54,
+        "exact_form_match": 48.0,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 59,
+        "latency_ms": 1784.18
+      },
+      "meta": {
+        "vram_mb": 1073.4,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter2_sft_multinoise"
+      }
+    },
+    "test": {
+      "phoatis_test_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 96.5,
+        "slot_precision": 91.44,
+        "slot_recall": 90.44,
+        "slot_f1": 90.93,
+        "unaccented_slot_f1": 90.93,
+        "null_hallucination_rate": 2.41,
+        "exact_form_match": 70.0,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 30,
+        "latency_ms": 1766.54
+      },
+      "phoatis_test_no_accent": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 95.0,
+        "slot_precision": 83.33,
+        "slot_recall": 80.6,
+        "slot_f1": 81.94,
+        "unaccented_slot_f1": 83.19,
+        "null_hallucination_rate": 3.93,
+        "exact_form_match": 44.0,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 49,
+        "latency_ms": 1763.53
+      },
+      "phoatis_test_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 95.0,
+        "slot_precision": 81.64,
+        "slot_recall": 78.96,
+        "slot_f1": 80.28,
+        "unaccented_slot_f1": 81.25,
+        "null_hallucination_rate": 4.01,
+        "exact_form_match": 40.0,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 50,
+        "latency_ms": 1755.67
+      },
+      "phoner_test_clean": {
+        "num_forms": 150,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 88.67,
+        "slot_precision": 36.84,
+        "slot_recall": 32.16,
+        "slot_f1": 34.34,
+        "unaccented_slot_f1": 34.34,
+        "null_hallucination_rate": 6.64,
+        "exact_form_match": 4.0,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 75,
+        "latency_ms": 1727.8
+      },
+      "phoner_test_chat_noisy": {
+        "num_forms": 150,
+        "json_validity_rate": 98.67,
+        "schema_compliance_rate": 92.0,
+        "slot_precision": 14.38,
+        "slot_recall": 11.89,
+        "slot_f1": 13.02,
+        "unaccented_slot_f1": 13.31,
+        "null_hallucination_rate": 11.06,
+        "exact_form_match": 2.0,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 125,
+        "latency_ms": 1752.88
+      },
+      "meta": {
+        "vram_mb": 1169.8,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter2_sft_multinoise"
+      }
+    }
+  },
+  "qwen25_0_5b_iter3_sft_dpo": {
+    "dev": {
+      "phoatis_dev_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 98.0,
+        "schema_compliance_rate": 96.5,
+        "slot_precision": 92.38,
+        "slot_recall": 71.61,
+        "slot_f1": 80.68,
+        "unaccented_slot_f1": 80.68,
+        "null_hallucination_rate": 0.77,
+        "exact_form_match": 46.5,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 10,
+        "latency_ms": 1727.86
+      },
+      "phoatis_dev_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 97.5,
+        "schema_compliance_rate": 95.0,
+        "slot_precision": 83.51,
+        "slot_recall": 56.92,
+        "slot_f1": 67.69,
+        "unaccented_slot_f1": 67.69,
+        "null_hallucination_rate": 1.0,
+        "exact_form_match": 28.5,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 13,
+        "latency_ms": 1725.22
+      },
+      "meta": {
+        "vram_mb": 1081.5,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter3_sft_dpo"
+      }
+    },
+    "test": {
+      "phoatis_test_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 97.0,
+        "schema_compliance_rate": 96.5,
+        "slot_precision": 91.64,
+        "slot_recall": 68.85,
+        "slot_f1": 78.63,
+        "unaccented_slot_f1": 78.63,
+        "null_hallucination_rate": 1.04,
+        "exact_form_match": 39.0,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 13,
+        "latency_ms": 1701.49
+      },
+      "phoatis_test_no_accent": {
+        "num_forms": 200,
+        "json_validity_rate": 97.5,
+        "schema_compliance_rate": 96.5,
+        "slot_precision": 88.66,
+        "slot_recall": 59.84,
+        "slot_f1": 71.45,
+        "unaccented_slot_f1": 71.62,
+        "null_hallucination_rate": 0.96,
+        "exact_form_match": 31.0,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 12,
+        "latency_ms": 1698.76
+      },
+      "phoatis_test_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 99.0,
+        "schema_compliance_rate": 97.5,
+        "slot_precision": 85.85,
+        "slot_recall": 59.7,
+        "slot_f1": 70.43,
+        "unaccented_slot_f1": 70.59,
+        "null_hallucination_rate": 0.88,
+        "exact_form_match": 28.5,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 11,
+        "latency_ms": 1689.95
+      },
+      "phoner_test_clean": {
+        "num_forms": 150,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 77.33,
+        "slot_precision": 45.83,
+        "slot_recall": 5.95,
+        "slot_f1": 10.53,
+        "unaccented_slot_f1": 11.0,
+        "null_hallucination_rate": 0.71,
+        "exact_form_match": 4.0,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 8,
+        "latency_ms": 1441.16
+      },
+      "phoner_test_chat_noisy": {
+        "num_forms": 150,
+        "json_validity_rate": 99.33,
+        "schema_compliance_rate": 83.33,
+        "slot_precision": 11.54,
+        "slot_recall": 0.81,
+        "slot_f1": 1.52,
+        "unaccented_slot_f1": 1.52,
+        "null_hallucination_rate": 0.44,
+        "exact_form_match": 2.67,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 5,
+        "latency_ms": 1403.21
+      },
+      "meta": {
+        "vram_mb": 1172.2,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter3_sft_dpo"
+      }
+    }
+  },
+  "qwen25_0_5b_iter4a_sft_full_r32": {
+    "dev": {
+      "phoatis_dev_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 99.0,
+        "slot_precision": 93.89,
+        "slot_recall": 90.78,
+        "slot_f1": 92.31,
+        "unaccented_slot_f1": 92.31,
+        "null_hallucination_rate": 1.0,
+        "exact_form_match": 74.5,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 13,
+        "latency_ms": 1696.74
+      },
+      "phoatis_dev_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 99.5,
+        "slot_precision": 85.71,
+        "slot_recall": 83.0,
+        "slot_f1": 84.33,
+        "unaccented_slot_f1": 84.92,
+        "null_hallucination_rate": 2.23,
+        "exact_form_match": 58.5,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 29,
+        "latency_ms": 1706.68
+      },
+      "meta": {
+        "vram_mb": 1100.2,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter4a_sft_full_r32"
+      }
+    },
+    "test": {
+      "phoatis_test_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 99.0,
+        "slot_precision": 94.19,
+        "slot_recall": 93.03,
+        "slot_f1": 93.61,
+        "unaccented_slot_f1": 93.61,
+        "null_hallucination_rate": 1.68,
+        "exact_form_match": 75.5,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 21,
+        "latency_ms": 1687.06
+      },
+      "phoatis_test_no_accent": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 98.5,
+        "slot_precision": 87.62,
+        "slot_recall": 86.07,
+        "slot_f1": 86.84,
+        "unaccented_slot_f1": 87.25,
+        "null_hallucination_rate": 3.45,
+        "exact_form_match": 52.0,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 43,
+        "latency_ms": 1688.24
+      },
+      "phoatis_test_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 99.0,
+        "slot_precision": 85.51,
+        "slot_recall": 83.06,
+        "slot_f1": 84.27,
+        "unaccented_slot_f1": 85.24,
+        "null_hallucination_rate": 3.37,
+        "exact_form_match": 46.5,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 42,
+        "latency_ms": 1710.33
+      },
+      "phoner_test_clean": {
+        "num_forms": 150,
+        "json_validity_rate": 99.33,
+        "schema_compliance_rate": 71.33,
+        "slot_precision": 42.95,
+        "slot_recall": 34.59,
+        "slot_f1": 38.32,
+        "unaccented_slot_f1": 38.62,
+        "null_hallucination_rate": 4.87,
+        "exact_form_match": 6.67,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 55,
+        "latency_ms": 1572.32
+      },
+      "phoner_test_chat_noisy": {
+        "num_forms": 150,
+        "json_validity_rate": 99.33,
+        "schema_compliance_rate": 71.33,
+        "slot_precision": 18.26,
+        "slot_recall": 10.81,
+        "slot_f1": 13.58,
+        "unaccented_slot_f1": 13.58,
+        "null_hallucination_rate": 7.52,
+        "exact_form_match": 2.67,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 85,
+        "latency_ms": 1528.89
+      },
+      "meta": {
+        "vram_mb": 1195.2,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter4a_sft_full_r32"
+      }
+    }
+  },
+  "qwen25_0_5b_iter4b_best_sft_dpo": {
+    "dev": {
+      "phoatis_dev_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 98.5,
+        "slot_precision": 96.17,
+        "slot_recall": 86.74,
+        "slot_f1": 91.21,
+        "unaccented_slot_f1": 91.21,
+        "null_hallucination_rate": 0.38,
+        "exact_form_match": 66.5,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 5,
+        "latency_ms": 1678.52
+      },
+      "phoatis_dev_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 99.0,
+        "slot_precision": 91.21,
+        "slot_recall": 76.22,
+        "slot_f1": 83.05,
+        "unaccented_slot_f1": 83.36,
+        "null_hallucination_rate": 0.77,
+        "exact_form_match": 50.5,
+        "total_active_slots": 694,
+        "total_null_slots": 1299,
+        "hallucinated_null_slots": 10,
+        "latency_ms": 1671.99
+      },
+      "meta": {
+        "vram_mb": 1100.2,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter4b_best_sft_dpo"
+      }
+    },
+    "test": {
+      "phoatis_test_clean": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 99.0,
+        "slot_precision": 94.94,
+        "slot_recall": 84.56,
+        "slot_f1": 89.45,
+        "unaccented_slot_f1": 89.45,
+        "null_hallucination_rate": 1.12,
+        "exact_form_match": 62.5,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 14,
+        "latency_ms": 1661.95
+      },
+      "phoatis_test_no_accent": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 98.0,
+        "slot_precision": 91.14,
+        "slot_recall": 74.45,
+        "slot_f1": 81.95,
+        "unaccented_slot_f1": 82.26,
+        "null_hallucination_rate": 0.88,
+        "exact_form_match": 41.5,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 11,
+        "latency_ms": 1642.18
+      },
+      "phoatis_test_chat_noisy": {
+        "num_forms": 200,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 100.0,
+        "slot_precision": 90.42,
+        "slot_recall": 73.5,
+        "slot_f1": 81.09,
+        "unaccented_slot_f1": 81.54,
+        "null_hallucination_rate": 0.72,
+        "exact_form_match": 37.5,
+        "total_active_slots": 732,
+        "total_null_slots": 1247,
+        "hallucinated_null_slots": 9,
+        "latency_ms": 1642.08
+      },
+      "phoner_test_clean": {
+        "num_forms": 150,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 32.0,
+        "slot_precision": 58.33,
+        "slot_recall": 18.92,
+        "slot_f1": 28.57,
+        "unaccented_slot_f1": 28.98,
+        "null_hallucination_rate": 1.24,
+        "exact_form_match": 4.67,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 14,
+        "latency_ms": 1417.07
+      },
+      "phoner_test_chat_noisy": {
+        "num_forms": 150,
+        "json_validity_rate": 100.0,
+        "schema_compliance_rate": 35.33,
+        "slot_precision": 36.11,
+        "slot_recall": 3.51,
+        "slot_f1": 6.4,
+        "unaccented_slot_f1": 6.4,
+        "null_hallucination_rate": 0.71,
+        "exact_form_match": 4.0,
+        "total_active_slots": 370,
+        "total_null_slots": 1130,
+        "hallucinated_null_slots": 8,
+        "latency_ms": 1346.84
+      },
+      "meta": {
+        "vram_mb": 1195.2,
+        "adapter_dir": "C:\\Users\\Hoang\\Desktop\\New folder (2)\\slm_viet_form_research\\checkpoints\\qwen25_0_5b_iter4b_best_sft_dpo"
+      }
+    }
+  },
+  "statistical_significance_bootstrap": {
+    "iter2_vs_iter1__phoatis_test_chat_noisy": {
+      "delta_slot_f1_mean": 61.92,
+      "delta_slot_f1_ci95": [
+        58.44,
+        65.3
+      ],
+      "p_value_f1": 0.0,
+      "delta_nhr_mean": -3.04,
+      "delta_nhr_ci95": [
+        -4.54,
+        -1.59
+      ],
+      "p_value_nhr": 0.0
+    },
+    "iter3_dpo_vs_iter2_sft__phoatis_test_chat_noisy": {
+      "delta_slot_f1_mean": -9.87,
+      "delta_slot_f1_ci95": [
+        -12.85,
+        -6.97
+      ],
+      "p_value_f1": 1.0,
+      "delta_nhr_mean": -3.14,
+      "delta_nhr_ci95": [
+        -4.3,
+        -2.09
+      ],
+      "p_value_nhr": 0.0
+    },
+    "iter4b_dpo_vs_iter4a_sft__phoatis_test_chat_noisy": {
+      "delta_slot_f1_mean": -3.16,
+      "delta_slot_f1_ci95": [
+        -4.95,
+        -1.25
+      ],
+      "p_value_f1": 1.0,
+      "delta_nhr_mean": -2.66,
+      "delta_nhr_ci95": [
+        -3.74,
+        -1.69
+      ],
+      "p_value_nhr": 0.0
+    },
+    "iter4b_vs_iter3__phoatis_test_chat_noisy": {
+      "delta_slot_f1_mean": 10.66,
+      "delta_slot_f1_ci95": [
+        7.96,
+        13.35
+      ],
+      "p_value_f1": 0.0,
+      "delta_nhr_mean": -0.17,
+      "delta_nhr_ci95": [
+        -0.65,
+        0.33
+      ],
+      "p_value_nhr": 0.308
+    },
+    "iter2_vs_iter1__phoner_test_clean": {
+      "delta_slot_f1_mean": -6.57,
+      "delta_slot_f1_ci95": [
+        -10.7,
+        -2.0
+      ],
+      "p_value_f1": 0.996,
+      "delta_nhr_mean": 0.98,
+      "delta_nhr_ci95": [
+        -0.09,
+        2.08
+      ],
+      "p_value_nhr": 0.968
+    },
+    "iter3_dpo_vs_iter2_sft__phoner_test_clean": {
+      "delta_slot_f1_mean": -23.76,
+      "delta_slot_f1_ci95": [
+        -29.39,
+        -18.09
+      ],
+      "p_value_f1": 1.0,
+      "delta_nhr_mean": -5.95,
+      "delta_nhr_ci95": [
+        -7.43,
+        -4.54
+      ],
+      "p_value_nhr": 0.0
+    },
+    "iter4b_dpo_vs_iter4a_sft__phoner_test_clean": {
+      "delta_slot_f1_mean": -9.79,
+      "delta_slot_f1_ci95": [
+        -14.75,
+        -5.11
+      ],
+      "p_value_f1": 1.0,
+      "delta_nhr_mean": -3.62,
+      "delta_nhr_ci95": [
+        -4.66,
+        -2.66
+      ],
+      "p_value_nhr": 0.0
+    },
+    "iter4b_vs_iter3__phoner_test_clean": {
+      "delta_slot_f1_mean": 18.02,
+      "delta_slot_f1_ci95": [
+        12.24,
+        23.65
+      ],
+      "p_value_f1": 0.0,
+      "delta_nhr_mean": 0.53,
+      "delta_nhr_ci95": [
+        -0.09,
+        1.3
+      ],
+      "p_value_nhr": 0.961
+    },
+    "iter2_vs_iter1__phoner_test_chat_noisy": {
+      "delta_slot_f1_mean": -3.96,
+      "delta_slot_f1_ci95": [
+        -8.68,
+        0.72
+      ],
+      "p_value_f1": 0.95,
+      "delta_nhr_mean": 4.82,
+      "delta_nhr_ci95": [
+        2.84,
+        6.96
+      ],
+      "p_value_nhr": 1.0
+    },
+    "iter3_dpo_vs_iter2_sft__phoner_test_chat_noisy": {
+      "delta_slot_f1_mean": -11.47,
+      "delta_slot_f1_ci95": [
+        -15.36,
+        -7.82
+      ],
+      "p_value_f1": 1.0,
+      "delta_nhr_mean": -10.6,
+      "delta_nhr_ci95": [
+        -12.51,
+        -8.81
+      ],
+      "p_value_nhr": 0.0
+    },
+    "iter4b_dpo_vs_iter4a_sft__phoner_test_chat_noisy": {
+      "delta_slot_f1_mean": -7.15,
+      "delta_slot_f1_ci95": [
+        -10.97,
+        -3.38
+      ],
+      "p_value_f1": 1.0,
+      "delta_nhr_mean": -6.81,
+      "delta_nhr_ci95": [
+        -8.17,
+        -5.53
+      ],
+      "p_value_nhr": 0.0
+    },
+    "iter4b_vs_iter3__phoner_test_chat_noisy": {
+      "delta_slot_f1_mean": 4.84,
+      "delta_slot_f1_ci95": [
+        2.25,
+        7.81
+      ],
+      "p_value_f1": 0.0,
+      "delta_nhr_mean": 0.27,
+      "delta_nhr_ci95": [
+        -0.37,
+        0.98
+      ],
+      "p_value_nhr": 0.807
+    }
+  }
+}

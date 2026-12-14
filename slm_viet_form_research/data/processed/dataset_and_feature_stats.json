@@ -1,0 +1,58 @@
+{
+  "raw_datasets": {
+    "phoatis_train": 4478,
+    "phoatis_dev": 500,
+    "phoatis_test": 893,
+    "phoatis_unique_slots": 82,
+    "phoner_test_total": 3000,
+    "phoner_zeroshot_eval_subset": 500,
+    "phoner_unique_slots": 10
+  },
+  "constructed_training_sets": {
+    "sft_v1_clean": 4478,
+    "sft_v2_multinoise_schema": 9508,
+    "dpo_preferences": 2400,
+    "dpo_error_distribution": {
+      "unnormalized_noisy_span": 669,
+      "slot_swap": 302,
+      "null_hallucination": 1347,
+      "omission_and_hallucination": 78,
+      "all_null_violation": 4
+    }
+  },
+  "feature_statistics": {
+    "phoatis_train_noisy": {
+      "num_samples": 4478,
+      "avg_syllable_len": 16.22,
+      "avg_schema_fields": 10.0,
+      "avg_positive_fields": 3.21,
+      "avg_null_fields": 6.79,
+      "avg_null_ratio_pct": 67.25,
+      "avg_diacritic_density_pct": 26.82,
+      "avg_abbrev_per_sentence": 1.57,
+      "avg_token_distortion_pct": 82.54
+    },
+    "phoatis_test_chat_noisy": {
+      "num_samples": 893,
+      "avg_syllable_len": 15.29,
+      "avg_schema_fields": 9.99,
+      "avg_positive_fields": 3.12,
+      "avg_null_fields": 6.87,
+      "avg_null_ratio_pct": 68.09,
+      "avg_diacritic_density_pct": 25.56,
+      "avg_abbrev_per_sentence": 2.26,
+      "avg_token_distortion_pct": 82.08
+    },
+    "phoner_zeroshot_chat_noisy": {
+      "num_samples": 500,
+      "avg_syllable_len": 33.94,
+      "avg_schema_fields": 10,
+      "avg_positive_fields": 2.39,
+      "avg_null_fields": 7.61,
+      "avg_null_ratio_pct": 76.14,
+      "avg_diacritic_density_pct": 27.69,
+      "avg_abbrev_per_sentence": 2.62,
+      "avg_token_distortion_pct": 71.26
+    }
+  }
+}

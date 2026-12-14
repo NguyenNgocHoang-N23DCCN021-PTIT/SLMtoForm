@@ -1,0 +1,272 @@
+[
+  {
+    "step": 15,
+    "total_steps": 450,
+    "epoch": 0.033,
+    "loss": 0.3809,
+    "lr": 8.88888888888889e-05,
+    "vram_mb": 1940.6,
+    "elapsed_sec": 264.2
+  },
+  {
+    "step": 30,
+    "total_steps": 450,
+    "epoch": 0.067,
+    "loss": 0.1842,
+    "lr": 0.00015998014346138074,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 529.7
+  },
+  {
+    "step": 45,
+    "total_steps": 450,
+    "epoch": 0.1,
+    "loss": 0.1484,
+    "lr": 0.00015928619905238243,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 795.2
+  },
+  {
+    "step": 60,
+    "total_steps": 450,
+    "epoch": 0.133,
+    "loss": 0.2179,
+    "lr": 0.00015760926279340183,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 1060.6
+  },
+  {
+    "step": 75,
+    "total_steps": 450,
+    "epoch": 0.167,
+    "loss": 0.0797,
+    "lr": 0.0001549701253730483,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 1326.3
+  },
+  {
+    "step": 90,
+    "total_steps": 450,
+    "epoch": 0.2,
+    "loss": 0.1373,
+    "lr": 0.00015140150686879052,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 1593.6
+  },
+  {
+    "step": 105,
+    "total_steps": 450,
+    "epoch": 0.233,
+    "loss": 0.0678,
+    "lr": 0.00014694765108279467,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 1860.0
+  },
+  {
+    "step": 120,
+    "total_steps": 450,
+    "epoch": 0.267,
+    "loss": 0.0822,
+    "lr": 0.0001416637770063979,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 2126.8
+  },
+  {
+    "step": 135,
+    "total_steps": 450,
+    "epoch": 0.3,
+    "loss": 0.1224,
+    "lr": 0.0001356153942139714,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 2393.0
+  },
+  {
+    "step": 150,
+    "total_steps": 450,
+    "epoch": 0.333,
+    "loss": 0.037,
+    "lr": 0.00012887749067393324,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 2655.5
+  },
+  {
+    "step": 165,
+    "total_steps": 450,
+    "epoch": 0.367,
+    "loss": 0.0966,
+    "lr": 0.00012153360304644603,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 2918.9
+  },
+  {
+    "step": 180,
+    "total_steps": 450,
+    "epoch": 0.4,
+    "loss": 0.0453,
+    "lr": 0.00011367478099426681,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 3186.5
+  },
+  {
+    "step": 195,
+    "total_steps": 450,
+    "epoch": 0.433,
+    "loss": 0.0299,
+    "lr": 0.00010539845834724342,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 3453.1
+  },
+  {
+    "step": 210,
+    "total_steps": 450,
+    "epoch": 0.467,
+    "loss": 0.062,
+    "lr": 9.680724511578224e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 3720.0
+  },
+  {
+    "step": 225,
+    "total_steps": 450,
+    "epoch": 0.5,
+    "loss": 0.0945,
+    "lr": 8.800765532992788e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 3986.9
+  },
+  {
+    "step": 240,
+    "total_steps": 450,
+    "epoch": 0.533,
+    "loss": 0.0235,
+    "lr": 7.910878647633077e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 4252.2
+  },
+  {
+    "step": 255,
+    "total_steps": 450,
+    "epoch": 0.567,
+    "loss": 0.0299,
+    "lr": 7.022096690546927e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 4519.1
+  },
+  {
+    "step": 270,
+    "total_steps": 450,
+    "epoch": 0.6,
+    "loss": 0.0949,
+    "lr": 6.145438797859773e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 4785.8
+  },
+  {
+    "step": 285,
+    "total_steps": 450,
+    "epoch": 0.633,
+    "loss": 0.0237,
+    "lr": 5.291773791308997e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 5051.9
+  },
+  {
+    "step": 300,
+    "total_steps": 450,
+    "epoch": 0.667,
+    "loss": 0.0196,
+    "lr": 4.4716854263789465e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 5318.5
+  },
+  {
+    "step": 315,
+    "total_steps": 450,
+    "epoch": 0.7,
+    "loss": 0.0936,
+    "lr": 3.6953411746930195e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 5586.6
+  },
+  {
+    "step": 330,
+    "total_steps": 450,
+    "epoch": 0.733,
+    "loss": 0.0312,
+    "lr": 2.9723661675011467e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 5854.8
+  },
+  {
+    "step": 345,
+    "total_steps": 450,
+    "epoch": 0.767,
+    "loss": 0.0558,
+    "lr": 2.3117238631139143e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 6120.4
+  },
+  {
+    "step": 360,
+    "total_steps": 450,
+    "epoch": 0.8,
+    "loss": 0.0501,
+    "lr": 1.7216049177707123e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 6385.2
+  },
+  {
+    "step": 375,
+    "total_steps": 450,
+    "epoch": 0.833,
+    "loss": 0.0224,
+    "lr": 1.2093256377231427e-05,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 6651.7
+  },
+  {
+    "step": 390,
+    "total_steps": 450,
+    "epoch": 0.867,
+    "loss": 0.0449,
+    "lr": 7.81237271526691e-06,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 6917.0
+  },
+  {
+    "step": 405,
+    "total_steps": 450,
+    "epoch": 0.9,
+    "loss": 0.0407,
+    "lr": 4.4264726713665065e-06,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 7177.2
+  },
+  {
+    "step": 420,
+    "total_steps": 450,
+    "epoch": 0.933,
+    "loss": 0.0125,
+    "lr": 1.9775347006432845e-06,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 7429.2
+  },
+  {
+    "step": 435,
+    "total_steps": 450,
+    "epoch": 0.967,
+    "loss": 0.0238,
+    "lr": 4.959207840612212e-07,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 7681.9
+  },
+  {
+    "step": 450,
+    "total_steps": 450,
+    "epoch": 1.0,
+    "loss": 0.0276,
+    "lr": 0.0,
+    "vram_mb": 1941.6,
+    "elapsed_sec": 7934.3
+  }
+]
